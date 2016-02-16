@@ -1,0 +1,1 @@
+The Azure Search Provider works in parallel to the default, Lucene based search provider.  It allows for custom indexes to be hosted in Azure Search as an alternative to Lucene.
