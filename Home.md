@@ -1,4 +1,4 @@
 Current Information:
 
 * [Summary]([Summary])
-* [Known Issues]([Known Issues])
+* [Known Issues](https://github.com/jscott1277/SitecoreAzureSearchProvider/wiki/Known-Issues)
